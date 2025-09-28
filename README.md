@@ -80,7 +80,7 @@
       </div>
     </div>
 
-    <div style="margin-top:12px" class="small muted">Per sbloccare la sezione nascosta: digita la parola <strong>cheat</strong> mentre sei sulla pagina.</div>
+    <div style="margin-top:12px" class="small muted"><strong>cheat</strong>.</div>
   </div>
 
   <script>
